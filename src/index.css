@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+:root {
+  background-color: #0f172a;
+  /* Slate 900 */
+  color: #f8fafc;
+  /* Slate 50 */
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+@media print {
+  body {
+    background-color: white;
+    color: black;
+  }
+
+  .print\:hidden {
+    display: none !important;
+  }
+
+  .print\:break-inside-avoid {
+    break-inside: avoid;
+  }
+
+  /* Override dark mode text for print */
+  .text-slate-100,
+  .text-slate-200,
+  .text-slate-300,
+  .text-slate-400 {
+    color: #1e293b !important;
+    /* Slate 800 */
+  }
+
+  .bg-slate-950,
+  .bg-slate-900\/50,
+  .backdrop-blur-md {
+    background: white !important;
+    border: 1px solid #e2e8f0;
+    box-shadow: none;
+  }
+}
